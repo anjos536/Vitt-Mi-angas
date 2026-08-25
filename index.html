@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitt &amp; Miçangas — miçangas feitas à mão</title>
+<meta name="description" content="Miçangas artesanais feitas à mão, conta por conta. Modelos prontos ou monte sua própria combinação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="#top">Vitt <span class="amp">&amp;</span> Miçangas</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#modelos">Modelos</a>
+      <a href="#monte">Monte a sua</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Sua vibe muda, sua miçanga também — reinvente-se</p>
+      <h1>Miçangas com a cor<br>do seu momento</h1>
+      <p class="lede">Cada acessório é montado fio a fio, aqui na bancada. Escolha um modelo pronto ou combine as cores e o pingente da sua, do jeito que quiser.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#modelos">Ver modelos prontos</a>
+        <a class="btn btn-ghost" href="#monte">Montar a minha</a>
+      </div>
+    </div>
+
+    <div class="hero-builder" id="monte">
+      <p class="builder-label">Monte a sua combinação</p>
+
+      <div class="builder-string-wrap">
+        <div class="builder-string" id="builderString" aria-live="polite"></div>
+        <p class="builder-empty" id="builderEmpty">Toque nas cores abaixo pra começar a enfiar as miçangas</p>
+      </div>
+
+      <div class="builder-swatches" role="group" aria-label="Cores de conta disponíveis">
+        <button class="swatch" data-color="#E2653F" data-name="coral" style="--c:#E2653F" aria-label="Coral" type="button"></button>
+        <button class="swatch" data-color="#2B9188" data-name="turquesa" style="--c:#2B9188" aria-label="Turquesa" type="button"></button>
+        <button class="swatch" data-color="#E0A72E" data-name="mostarda" style="--c:#E0A72E" aria-label="Mostarda" type="button"></button>
+        <button class="swatch" data-color="#8E72B8" data-name="lilás" style="--c:#8E72B8" aria-label="Lilás" type="button"></button>
+        <button class="swatch" data-color="#2A2118" data-name="preto" style="--c:#2A2118" aria-label="Preto" type="button"></button>
+        <button class="swatch swatch-light" data-color="#F4EFE3" data-name="marfim" style="--c:#F4EFE3" aria-label="Marfim" type="button"></button>
+      </div>
+
+      <p class="builder-label builder-label-sm">Escolha um pingente (opcional)</p>
+      <div class="builder-charms" role="group" aria-label="Pingentes disponíveis">
+        <button class="charm" data-charm="none" data-name="nenhum" aria-label="Sem pingente" aria-pressed="true" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="4" y1="4" x2="20" y2="20"/><circle cx="12" cy="12" r="8"/></svg>
+        </button>
+        <button class="charm" data-charm="coracao" data-name="coração" aria-label="Coração" aria-pressed="false" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="charm" data-charm="estrela" data-name="estrela" aria-label="Estrela" aria-pressed="false" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        </button>
+        <button class="charm" data-charm="lua" data-name="lua" aria-label="Lua" aria-pressed="false" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="charm" data-charm="flor" data-name="flor" aria-label="Flor" aria-pressed="false" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="7" r="3.2"/><circle cx="12" cy="17" r="3.2"/><circle cx="7" cy="12" r="3.2"/><circle cx="17" cy="12" r="3.2"/><circle cx="12" cy="12" r="2.6" fill="var(--card)"/></svg>
+        </button>
+      </div>
+
+      <div class="builder-actions">
+        <button id="builderReset" class="btn btn-ghost btn-sm" type="button">Limpar</button>
+        <button id="builderOrder" class="btn btn-primary btn-sm" type="button">Copiar combinação</button>
+      </div>
+      <p class="builder-feedback" id="builderFeedback" role="status"></p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 600 24" preserveAspectRatio="none"><path d="M0 12 Q 25 0, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12" /></svg>
+  </div>
+
+  <section class="models wrap" id="modelos">
+    <p class="eyebrow">Modelos prontos</p>
+    <h2>Pra levar hoje</h2>
+
+    <div class="model-grid">
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#E2653F"></i><i style="--c:#E0A72E"></i><i style="--c:#E2653F"></i><i style="--c:#E0A72E"></i><i style="--c:#E2653F"></i>
+        </div>
+        <h3>Aurora</h3>
+        <p class="price">R$ 18,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#2B7FB8"></i><i style="--c:#2B9188"></i><i style="--c:#2B7FB8"></i><i style="--c:#2B9188"></i><i style="--c:#2B7FB8"></i>
+        </div>
+        <h3>Oceano</h3>
+        <p class="price">R$ 18,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#5C8A3A"></i><i style="--c:#D97BA0"></i><i style="--c:#5C8A3A"></i><i style="--c:#D97BA0"></i><i style="--c:#5C8A3A"></i>
+        </div>
+        <h3>Jardim</h3>
+        <p class="price">R$ 20,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#C9482B"></i><i style="--c:#E0A72E"></i><i style="--c:#8E72B8"></i><i style="--c:#E0A72E"></i><i style="--c:#C9482B"></i>
+        </div>
+        <h3>Pôr do sol</h3>
+        <p class="price">R$ 20,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#2A2118"></i><i style="--c:#8E72B8"></i><i style="--c:#2A2118"></i><i style="--c:#8E72B8"></i><i style="--c:#2A2118"></i>
+        </div>
+        <h3>Noite estrelada</h3>
+        <p class="price">R$ 18,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card">
+        <span class="card-hole" aria-hidden="true"></span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#E8B79A"></i><i style="--c:#F4EFE3"></i><i style="--c:#E8B79A"></i><i style="--c:#F4EFE3"></i><i style="--c:#E8B79A"></i>
+        </div>
+        <h3>Doce de coco</h3>
+        <p class="price">R$ 16,00</p>
+        <a class="card-link" href="#contato">Pedir esse modelo</a>
+      </article>
+
+      <article class="model-card model-card-custom">
+        <span class="card-tag">Sob encomenda</span>
+        <div class="card-beads" aria-hidden="true">
+          <i style="--c:#8E72B8"></i><i style="--c:#E2653F"></i><i style="--c:#2B9188"></i>
+        </div>
+        <h3>Sua combinação</h3>
+        <p class="price">a partir de R$ 22,00</p>
+        <a class="card-link" href="#monte">Montar a minha</a>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 600 24" preserveAspectRatio="none"><path d="M0 12 Q 25 24, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12" /></svg>
+  </div>
+
+  <section class="process wrap">
+    <p class="eyebrow">Como chega até você</p>
+    <ol class="steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3>Você escolhe</h3>
+        <p>Um modelo pronto ou uma combinação sua, montada aqui do lado.</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3>Nós montamos</h3>
+        <p>Miçanga por miçanga, à mão, do seu tamanho.</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3>Você recebe</h3>
+        <p>Combinamos a entrega ou o envio, certinho do jeitinho que ficou combinado.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="about wrap" id="sobre">
+    <div class="about-visual" aria-hidden="true">
+      <span style="--c:#E2653F"></span><span style="--c:#E0A72E"></span><span style="--c:#2B9188"></span>
+      <span style="--c:#8E72B8"></span><span style="--c:#2A2118"></span><span style="--c:#F4EFE3"></span>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">Sobre a Vitt &amp; Miçangas</p>
+      <h2>Uma bancada, muitas cores</h2>
+      <p>Tudo começa com um monte de miçangas espalhadas na mesa. Cada acessório sai daqui montado à mão, uma miçanga de cada vez — sem dois exatamente iguais. Se quiser algo só seu, é só combinar as cores e o pingente por aqui.</p>
+    </div>
+  </section>
+
+  <section class="contact wrap" id="contato">
+    <p class="eyebrow">Fale com a gente</p>
+    <h2>Vamos combinar sua miçanga</h2>
+    <div class="contact-grid">
+
+      <a class="contact-card" href="https://wa.me/5571983930257?text=Ol%C3%A1!%20Vi%20sua%20lojinha%20e%20quero%20criar%20meu%20acess%C3%B3rio." target="_blank" rel="noopener">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <h3>WhatsApp</h3>
+        <p>Fala direto com a gente e já manda sua combinação de cores</p>
+      </a>
+
+      <a class="contact-card" href="https://www.instagram.com/vitt_micangas_?igsi=MTd1OWliZGxpczRveQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h3>Instagram</h3>
+        <p>Veja os modelos prontos e os bastidores da bancada</p>
+      </a>
+
+      <a class="contact-card" href="mailto:vitt.micangas5@gmail.com">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6 12 13 2 6"/></svg>
+        </span>
+        <h3>E-mail</h3>
+        <p>Prefere escrever com calma? Manda um e-mail pra gente</p>
+      </a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div>
+      <p class="logo footer-logo">Vitt <span class="amp">&amp;</span> Miçangas</p>
+      <p class="footer-note">Sua vibe muda, sua miçanga também — reinvente-se.</p>
+    </div>
+  </div>
+  <p class="footer-copy wrap">© 2026 Vitt &amp; Miçangas — feito à mão.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
